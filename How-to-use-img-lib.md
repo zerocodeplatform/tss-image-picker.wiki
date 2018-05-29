@@ -37,6 +37,11 @@ Now in-order to use the img-lib module to display the image send the options arr
 ***
 In options variable send the required option like source,height,width etc.The following options you can send and based on the data the image will render
 ***
+The options variable show be binded to Imageproperties interface by the following declarations
+***
+ **options: Imageproperties;**
+***
+
 The options json is
 ***
 `this.options={`
