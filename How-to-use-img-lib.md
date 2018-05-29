@@ -1,6 +1,4 @@
 
-***
-
 Install the package using the following command
 
 ***
