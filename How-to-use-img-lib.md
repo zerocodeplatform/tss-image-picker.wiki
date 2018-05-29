@@ -39,7 +39,10 @@ The options variable show be binded to Imageproperties interface by the followin
 ***
  **options: Imageproperties;**
 ***
-
+It is imported in the following way
+***
+*`import { Imageproperties } from 'tss-img-lib/lib/view/imageproperties'`*;
+***
 The options json is
 ***
 `this.options={`
