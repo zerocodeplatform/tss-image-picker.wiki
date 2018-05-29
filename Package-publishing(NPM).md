@@ -1,4 +1,4 @@
-***
+
 After developing the code we need to build the library by the following command
 ***
 **ng build img-lib**(package-name).
